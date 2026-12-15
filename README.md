@@ -1,6 +1,6 @@
 # Hi, I'm Aman Kumar 👋
 
-**Full-Stack & AI Software Engineer** | B.Tech, **NIT Rourkela '25** | **Immediate Joiner**
+**Full-Stack & AI Software Engineer** | B.Tech, **NIT Rourkela '25**
 
 I design and ship production web platforms, serverless APIs, Chrome Manifest V3 browser-automation tools, and cross-platform mobile apps—from full-stack SaaS architecture and payment webhooks to edge computing on Cloudflare.
 
